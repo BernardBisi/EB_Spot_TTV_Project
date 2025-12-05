@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env/
+.venv/
+env/
+venv/
+
+# Data (we don't want raw or processed LC in repo)
+data_raw/
+data_processed/
+
+# Logs
+logs/
+
+# System
+.DS_Store
+Thumbs.db
