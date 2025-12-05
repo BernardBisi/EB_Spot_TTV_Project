@@ -1,0 +1,23 @@
+name: eb_spot_ttv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - astropy
+  - astroquery
+  - matplotlib
+  - jupyterlab
+  - tqdm
+  - uncertainties
+  - numba
+  - pip
+  - pip:
+      - batman-package
+      - lightkurve
+      - tqdm
+      - SOAP-T
+      - ipykernel
+
